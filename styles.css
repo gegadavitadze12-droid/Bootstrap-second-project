@@ -1,0 +1,20 @@
+
+@media (max-width: 768px){
+    .present{
+        font-size: 40px;
+    }
+    .quickly{
+        font-size: 20px;
+    }
+    
+    
+}
+
+@media (max-width: 576px){
+    .present{
+        font-size: 30px;
+    }
+    .quickly{
+        font-size: 10px;
+    }
+}
